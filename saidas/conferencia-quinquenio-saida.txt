@@ -1,0 +1,25 @@
+Conferência dos casos A a F
+
+OK    A excluídos                  obtido 0                        esperado 0
+OK    A integralização             obtido 27/02/2025               esperado 27/02/2025
+OK    A dia seguinte               obtido 28/02/2025               esperado 28/02/2025
+OK    A dias até 31/12/2024        obtido 1767                     esperado 1767
+OK    B excluídos                  obtido 4                        esperado 4
+OK    B integralização             obtido 03/03/2025               esperado 03/03/2025
+OK    B dia seguinte               obtido 04/03/2025               esperado 04/03/2025
+OK    C excluídos                  obtido 6                        esperado 6
+OK    C integralização             obtido 05/03/2025               esperado 05/03/2025
+OK    C dia seguinte               obtido 06/03/2025               esperado 06/03/2025
+OK    C soma sem união             obtido 8                        esperado 8
+OK    D excluídos                  obtido 5                        esperado 5
+OK    D integralização             obtido 04/03/2025               esperado 04/03/2025
+OK    D dia seguinte               obtido 05/03/2025               esperado 05/03/2025
+OK    E primeiro evento            obtido 27                       esperado 27
+OK    E computados                 obtido 3                        esperado 3
+OK    E excedentes                 obtido 4                        esperado 4
+OK    E parcela computada          obtido 10/02/2025 a 12/02/2025  esperado 10/02/2025 a 12/02/2025
+OK    E parcela excedente          obtido 13/02/2025 a 16/02/2025  esperado 13/02/2025 a 16/02/2025
+OK    F computáveis até o corte    obtido 1824                     esperado 1824
+OK    F integralização             obtido null                     esperado null
+
+21 de 21 verificações conferem.

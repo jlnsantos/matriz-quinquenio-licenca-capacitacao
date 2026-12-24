@@ -1,0 +1,157 @@
+Vínculos reclassificados: 151 | atos distintos, unificadas as grafias: 47 | grafias na matriz: 48
+Atos reclassificados, como grafados na matriz: CGU NT 491/2023/CGUNE/DICOR/CRG | CGU Portaria Normativa 11, de 03/06/2022 | Enunciado 22, de 26/02/2018 (CGU) | IN INPI/PR nº 03, de 02/07/2024 | IN PRF nº 124 de 29/12/2023 | IN PRF nº 132, de 22/07/2024 | NT CGU nº 491/2023/CGUNE/CRG | NT nº 1110/2022/CGUNE/CRG | NT nº 1707/2020/CGUNE/CRG | NT nº 1938/2023/CGUNE/DICOR/CRG | NT nº 2189/2025/CGUNE/DICOR/CRG | NT nº 2213/2023/CGUNE/DICOR/CRG | NT nº 2674/2020/CGUNE/CRG | NT nº 2693/2021/CGUNE/CRG | NT nº 2859/2024/CGU | NT nº 299/2023/CGUNE/DICOR/CRG | NT nº 3198/2025/CGUNE/DICOR/CRG | NT nº 60/2025/CGUNE/DICOR/CRG | Nota Técnica nº 3555/2025 (CGU) | Portaria CETENE nº 41, de 17/06/2021 | Portaria Conjunta DGP/PRES/INSS nº 52, de 09/09/2024 | Portaria Conjunta DGP/PRES/INSS nº 59, de 24/02/2025 | Portaria Conjunta DGP/PRES/INSS nº 62, de 29/08/2025 | Portaria Conjunta DGP/PRES/INSS nº 64, de 19/01/2026 | Portaria Conjunta DGP/PRES/INSS nº 67, de 04/08/2026 | Portaria DGP/INSS nº 145, de 06/08/2026 | Portaria DGP/INSS nº 163, de 09/10/2026 | Portaria DGP/PRES/INSS nº 63, de 30/12/2025 | Portaria Funai 1482/2026 | Portaria GM/MS nº 11685, de 02/07/2026 | Portaria GM/MS nº 2.789, de 14/10/2020 | Portaria GM/MS nº 243/2015 | Portaria GM/MS nº 3.384, de 19/03/2024 | Portaria GM/MS nº 5.757/2024 | Portaria GM/MS nº 5.788, de 28/11/2024 | Portaria GM/MS nº 6.567, de 24/01/2025 | Portaria GM/MS nº 6.569, de 31/01/2025 | Portaria GM/MS nº 6.861, de 14/04/2025 | Portaria GM/MS nº 6568 de 27/01/2025 | Portaria GM/MS nº 913, de 22/04/2022 | Portaria MDS nº 1.014, de 13/08/2024 | Portaria MRE nº 690, de 16/09/2026 | Portaria MS nº 158/2016 | Portaria MTP nº 1.467/2022 | Portaria Normativa CGU nº 27, de 11/10/2022 | Portaria Normativa RET IFSP nº 17, de 27/08/2021 | Portaria nº 587/2015 (MS) | Resolução Normativa Ibram nº 42, de 05/05/2026
+Bootstrap: 10000 reamostras, semente 20261221, gerador mulberry32, intervalo percentil de 95%.
+Situações: 99 { C: 54, L: 3, S: 12, V: 25, N: 1, R: 1, E: 3 } em aberto: { 'Não': 74, Sim: 25 }
+Natureza das 25 em aberto: { 'Interpretação': 15, 'Dados ou ato': 10 }
+Vínculos situação-referência: 1643 | normas 796 | jurisprudência 164 | apoio 683
+Normas distintas: grafias na matriz 297 | após unificar as grafias variantes de 8 atos: 290 { 'ato com força de lei': 69, 'ato infralegal': 193, decreto: 28 }
+Jurisprudência distinta: 55 | apoio distinto: 236
+
+Blocos
+C+L: n=57; normas mediana 5 (Q1 3, Q3 8); base legal principal mediana 3; infralegal mediana 50%; ano mediano por situação 2014.5 (57 com ano); com jurisprudência 18; código na parte lida 33, catálogo 6, só frequência 3, sem código 15, algum código 42/57 (74%)
+S+R+N+E: n=17; normas mediana 8 (Q1 5, Q3 12); base legal principal mediana 4; infralegal mediana 67%; ano mediano por situação 2009.5 (17 com ano); com jurisprudência 9; código na parte lida 10, catálogo 0, só frequência 3, sem código 4, algum código 13/17 (76%)
+V: n=25; normas mediana 11 (Q1 7, Q3 15); base legal principal mediana 4; infralegal mediana 60%; ano mediano por situação 2019.5 (25 com ano); com jurisprudência 19; código na parte lida 12, catálogo 5, só frequência 6, sem código 2, algum código 23/25 (92%)
+
+Probabilidade de superioridade (empates valem 0,5)
+V contra assentadas, normas: 0,76 IC95% 0,65 a 0,86
+V contra C e L, normas: 0,78 IC95% 0,67 a 0,88
+V contra assentadas, só a base legal principal: 0,65 IC95% 0,53 a 0,77
+V contra assentadas, só situações sem decisão judicial: 0,72 IC95% 0,46 a 0,93 | n 6 e 47, medianas 7 e 4
+Mediana geral de normas por situação: 7
+V contra assentadas, ano mediano por situação (mais recente): 0,67 IC95% 0,55 a 0,78 | n 25 e 74
+Dentro do grupo: 1: V 6 med 14, assentadas 5 med 4, PS 0,82 | 3: V 1 med 5, assentadas 5 med 3, PS 0,60 | 6: V 2 med 7, assentadas 9 med 5, PS 0,58 | 8: V 1 med 6, assentadas 4 med 4, PS 0,75 | 9: V 2 med 15, assentadas 1 med 8, PS 1,00 | 10: V 6 med 7.5, assentadas 3 med 3, PS 0,78 | 11: V 6 med 12.5, assentadas 14 med 10, PS 0,61 | 12: V 1 med 12, assentadas 1 med 6, PS 1,00
+PS estratificada por grupo: 0,68 em 162 pares, IC95% (reamostragem dentro de cada grupo) 0,50 a 0,84
+PS estratificada sem o grupo 11: 0,74 em 78 pares, IC95% (reamostragem dentro de cada grupo) 0,56 a 0,90
+
+Grupo | situações | classes | em aberto | mediana de normas
+1. Jornada, frequência e exercício | 11 | C 5, V 6 | 6 | 12
+2. Férias e ausências legais | 8 | C 8 | 0 | 4.5
+3. Licenças por motivo de saúde | 6 | L 3, C 1, S 1, V 1 | 1 | 4
+4. Licenças parentais e amamentação | 9 | C 9 | 0 | 5
+5. Capacitação e ações de desenvolvimento | 10 | C 9, S 1 | 0 | 4
+6. Movimentação, cessão e exercício em outro órgão | 11 | C 9, V 2 | 2 | 5
+7. Mandatos e atividade política, classista e militar | 5 | C 3, S 2 | 0 | 6
+8. Licenças sem remuneração e disponibilidade | 5 | S 4, V 1 | 1 | 5
+9. Faltas e greve | 3 | S 1, V 2 | 2 | 10
+10. Disciplinar, judicial e cadastral | 9 | S 1, C 2, V 6 | 6 | 7
+11. Vínculo, provimento e tempo anterior | 20 | V 6, N 1, C 7, R 1, S 2, E 3 | 6 | 10.5
+12. Situações excepcionais da pandemia | 2 | C 1, V 1 | 1 | 9
+
+Composição
+Atos infralegais por espécie: {
+  'instrução normativa': 29,
+  comunicado: 10,
+  'nota técnica ou informativa': 90,
+  portaria: 18,
+  'ofício': 15,
+  'resolução': 10,
+  'parecer, orientação ou enunciado': 21
+}
+Ano por conjunto de normas, só em aberto: 62 normas, mediana 2020 , de 2023 em diante 21/59
+Ano por conjunto de normas, só assentadas: 126 normas, mediana 2016 , de 2023 em diante 34/122
+Ano por conjunto de normas, ambas: 102 normas, mediana 2020 , de 2023 em diante 36/98
+Normas citadas pelas situações em aberto: 164 | triagem de vigência (lista própria da planilha de subsídios): 203 {
+  'Sem indicação no registro': 170,
+  'Eficácia a confirmar': 20,
+  'Revogado, exaurido ou vigência encerrada': 13
+}
+Mediana de normas, Interpretação 13
+Mediana de normas, Dados ou ato 7
+Quadro C1 (decisões de tribunais; só Judiciário identificado entre parênteses):
+  QN50 Falta por greve | Interpretação | normas 10 | decisões 3 (1)
+  QN54 Afastamento preventivo em PAD | Interpretação | normas 18 | decisões 7 (7)
+  QN58 Reclusão | Interpretação | normas 14 | decisões 9 (9)
+  QN68 Reversão voluntária ou por interesse administrativo | Interpretação | normas 10 | decisões 3 (1)
+  QN84 PGD: inexecução do plano de trabalho não compensada | Interpretação | normas 13 | decisões 2 (0)
+  QN21 Saúde aguardando perícia | Dados ou ato | normas 5 | decisões 0 (0)
+  QN71 Tempo público federal civil anterior | Dados ou ato | normas 17 | decisões 11 (11)
+  QN92 Anulação de desligamento sem restabelecimento integral expressamente reconhecido | Dados ou ato | normas 15 | decisões 15 (14)
+
+Códigos da Tabela de Afastamentos relacionados a situações: 115 linhas, 110 códigos distintos
+Nota da planilha de códigos: Fonte dos códigos: telas da Tabela de Afastamentos do SIGEPE (pesquisa de 07/12/2026, competência 12/26), páginas 1 a 5 e 7 de 24, com 120 dos 463 registros. Faltam a página 6 (códigos 0095 a 0114) e as páginas 8 a 24.
+
+Classificação cega
+Densidade pela classificação cega: V n=26 mediana 10 | assentadas n=73 mediana 6 | PS 0,72 IC95% 0,60 a 0,83
+Três zonas
+núcleo em aberto: n=18; normas mediana 12 (Q1 8.5, Q3 16.5); base legal principal mediana 4; infralegal mediana 65%; ano mediano por situação 2020 (18 com ano); com jurisprudência 15; código na parte lida 9, catálogo 1, só frequência 6, sem código 2, algum código 16/18 (89%)
+disputada: n=15; normas mediana 9 (Q1 5, Q3 11.5); base legal principal mediana 3; infralegal mediana 60%; ano mediano por situação 2015 (15 com ano); com jurisprudência 7; código na parte lida 5, catálogo 4, só frequência 0, sem código 6, algum código 9/15 (60%)
+assentada nas duas: n=66; normas mediana 6 (Q1 3, Q3 8.75); base legal principal mediana 3; infralegal mediana 50%; ano mediano por situação 2011.25 (66 com ano); com jurisprudência 24; código na parte lida 41, catálogo 6, só frequência 6, sem código 13, algum código 53/66 (80%)
+PS núcleo contra assentadas nas duas: 0,80 IC95% 0,67 a 0,90
+PS disputadas contra assentadas nas duas: 0,65 IC95% 0,49 a 0,79
+PS núcleo contra disputadas: 0,68 IC95% 0,49 a 0,86
+PS núcleo contra assentadas nas duas, só a base legal principal: 0,65 IC95% 0,50 a 0,79
+Natureza da pendência no núcleo: { 'Dados ou ato': 7, 'Interpretação': 11 } | classes da matriz nas disputadas: { C: 7, V: 7, S: 1 } | classes cegas nas disputadas: { V: 8, C: 6, S: 1 }
+Disputadas: QN06 Casamento ou união estável (matriz C, cega V, normas 5); QN22 Consulta/exame e acompanhamento autorizado (matriz V, cega C, normas 9); QN41 SUS à disposição de outro ente (matriz V, cega C, normas 3); QN55 Comissão de inquérito/PAD e sindicância (matriz V, cega C, normas 5); QN60 Participação em liquidação de outro órgão (matriz V, cega C, normas 11); QN61 Banco de horas, recesso, compensação (matriz V, cega C, normas 15); QN74 Tempo militar anterior nas Forças Armadas (matriz C, cega V, normas 9); QN76 Licença empresarial de pesquisador para inovação (matriz V, cega S, normas 6); QN78 Afastamento em acumulação de cargos (investidura em comissão) (matriz V, cega C, normas 25); QN85 Recondução ao cargo anteriormente ocupado (matriz C, cega V, normas 12); QN89 Cautelar judicial de afastamento da função, sem prisão (matriz C, cega V, normas 9); QN93 Trânsito necessário à licença para capacitação no exterior (matriz C, cega V, normas 4); QN96 Prorrogação da licença-paternidade por internação (matriz C, cega V, normas 5); QN97 Complementação de licença parental por falecimento do beneficiário (matriz C, cega V, normas 3); QN98 Intervalo entre vacância/posse e exercício no novo cargo federal (matriz S, cega V, normas 17)
+
+=== Seção 4.2 e Tabela B1, jurisprudência, dossiê e recência ===
+Jurisprudência distinta 55 | acórdãos do TCU 11 | sem decisão identificada 1 | decisões judiciais distintas, unificada a ADI 7495 42
+Bloco C+L: com decisão judicial 14/57; com decisão judicial ou do TCU 18/57; só TCU 4
+Bloco S+R+N+E: com decisão judicial 9/17; com decisão judicial ou do TCU 9/17; só TCU 0
+Bloco V: com decisão judicial 10/25; com decisão judicial ou do TCU 19/25; só TCU 9
+V contra assentadas, só situações sem decisão judicial (TCU não conta como judicial): 0,78 IC95% 0,63 a 0,91 | n 15 e 51, medianas 11 e 4
+  (mesma medida sem decisão judicial nem do TCU: 0,72 0,46 a 0,93 n 6 e 47)
+Dossiê, referências de apoio: V mediana 9,00, assentadas 3,50, PS 0,77 IC95% 0,64 a 0,88
+Dossiê, jurisprudência (judicial ou TCU): V mediana 2,00, assentadas 0,00, PS 0,73 IC95% 0,62 a 0,84
+Dossiê, total de referências: V mediana 25,00, assentadas 10,00, PS 0,82 IC95% 0,71 a 0,91
+Dossiê, proporção de normas no dossiê: V mediana 0,43, assentadas 0,56, PS 0,34 IC95% 0,23 a 0,47
+Proporção infralegal, V contra assentadas: PS 0,62 IC95% 0,50 a 0,74
+Proporção infralegal, V contra C e L: PS 0,65 IC95% 0,53 a 0,77
+Proporção infralegal, V contra S, R, N e E: PS 0,53 IC95% 0,35 a 0,71
+Recência por ano mínimo: V mediana 1990, assentadas 1990, PS 0,55 IC95% 0,44 a 0,66
+Recência por ano máximo: V mediana 2026, assentadas 2025, PS 0,73 IC95% 0,64 a 0,82
+Normas até 2018: PS 0,60 IC95% 0,46 a 0,72 | de 2019 em diante: PS 0,73 IC95% 0,61 a 0,84
+Só leis e decretos: V mediana 3, assentadas 2, PS 0,63 IC95% 0,50 a 0,75
+Sem notas técnicas e informativas: PS 0,81 IC95% 0,70 a 0,90
+Bloco C+L: código de afastamento lido 33/57 (58%), lido ou inferido pelo catálogo 39/57 (68%)
+Bloco S+R+N+E: código de afastamento lido 10/17 (59%), lido ou inferido pelo catálogo 10/17 (59%)
+Bloco V: código de afastamento lido 12/25 (48%), lido ou inferido pelo catálogo 17/25 (68%)
+Situações que citam a NT 61/2015: QN31 (S), QN65 (C), QN66 (R), QN71 (V), QN74 (C), QN85 (C), QN90 (C)
+Triagem de vigência: registros 203 | normas distintas citadas pelas V 164
+Sensibilidade, tempo militar (QN74) e recondução (QN85) como V: 0,77 IC95% 0,66 a 0,87
+Sensibilidade, tempo civil anterior (QN71) como C: 0,74 IC95% 0,63 a 0,85
+Sensibilidade, cautelar judicial (QN89) como V: 0,76 IC95% 0,65 a 0,86
+Sensibilidade, cautelar por improbidade (QN99) como C: 0,76 IC95% 0,64 a 0,87
+Sensibilidade, QN74, QN85 e QN89 como V e QN71 e QN99 como C: 0,76 IC95% 0,64 a 0,86
+  QN54 Afastamento preventivo em PAD | classe V | normas 18
+  QN89 Cautelar judicial de afastamento da função, sem prisão | classe C | normas 9
+  QN99 Afastamento judicial cautelar por improbidade administrativa | classe V | normas 8
+  QN71 Tempo público federal civil anterior | classe V | normas 17
+  QN74 Tempo militar anterior nas Forças Armadas | classe C | normas 9
+  QN85 Recondução ao cargo anteriormente ocupado | classe C | normas 12
+  QN96 Prorrogação da licença-paternidade por internação | classe C | normas 5
+  QN06 Casamento ou união estável | classe C | normas 5
+  QN97 Complementação de licença parental por falecimento do beneficiário | classe C | normas 3
+Zona núcleo em aberto: n 18; com decisão judicial 9; judicial ou TCU 15; código de afastamento lido ou inferido 10; algum código 16; ano mediano (inteiro) 2020
+Zona disputada: n 15; com decisão judicial 4; judicial ou TCU 7; código de afastamento lido ou inferido 9; algum código 9; ano mediano (inteiro) 2015
+Zona assentada nas duas: n 66; com decisão judicial 20; judicial ou TCU 24; código de afastamento lido ou inferido 47; algum código 53; ano mediano (inteiro) 2011
+
+=== Tabela B1, reclassificações, zonas e Tabela 2 ===
+Decisões de tribunais distintas, unificada a ADI 7495: 54
+Sensibilidade, só tempo militar (QN74) como V: 0,76 IC95% 0,65 a 0,86 | só recondução (QN85) como V: 0,77 IC95% 0,65 a 0,87
+Sensibilidade, complementação da licença parental (QN97) como V: 0,74 IC95% 0,62 a 0,85
+Sensibilidade, todas as trocas e QN97 como V: 0,74 IC95% 0,62 a 0,84
+Grupos temáticos: 12 | PS principal, IC95% por conglomerado de grupo: 0,66 a 0,88 | base legal principal: 0,54 a 0,77
+Só normas fora da base legal principal: V mediana 6 , assentadas 2.5 , PS 0,72 IC95% 0,60 a 0,83
+Em aberto de natureza "Interpretação": 15; também V na cega 11
+Em aberto de natureza "Dados ou ato": 10; também V na cega 7
+Classificação cega, só normas fora da base legal principal: PS 0,73 IC95% 0,62 a 0,83
+Núcleo contra assentadas nas duas, só normas fora da base legal principal: PS 0,79 IC95% 0,66 a 0,89
+
+=== Tabela B1, base legal principal, ano por bloco e disputadas ===
+Ano mediano das normas, bloco C+L: 2014.5 | arredondado 2015
+Ano mediano das normas, bloco S+R+N+E: 2009.5 | arredondado 2010
+Ano mediano das normas, bloco V: 2019.5 | arredondado 2020
+Com decisão judicial: em aberto 10/25 | assentadas em conjunto 23/74
+Situações com jurisprudência só por entrada sem decisão identificada (não contam como com decisão): QN35 (C+L)
+Disputadas, V só na matriz: n 7, mediana 9 | V só na cega: n 8, mediana 7 | assentadas nas duas: n 66
+PS V só na matriz contra V só na cega: 0,60 IC95% 0,29 a 0,88
+PS V só na matriz contra assentadas nas duas: 0,68 IC95% 0,47 a 0,88
+PS V só na cega contra assentadas nas duas: 0,61 IC95% 0,42 a 0,80
+Idem, só normas fora da base legal principal: medianas 2 e 3.5 | PS V só na matriz contra V só na cega 0,46 IC95% 0,14 a 0,76
+
+=== Seção 4.2, assentadas, vigência e acórdãos do TCU ===
+Mediana de normas das 74 assentadas: 6
+Assentadas que citam norma triada como revogada, exaurida ou encerrada: 12 | QN01, QN16, QN31, QN65, QN66, QN72, QN74, QN77, QN79, QN85, QN90, QN98
+  das quais citam NT nº 61/2015/CGNOR/DENOP/SEGEP/MP (continuidade, recondução e tempo militar; eficácia exaurida em 03/05/2021) : 6 | QN31, QN65, QN66, QN74, QN85, QN90
+Situações em aberto só com decisão do TCU: 9 | acórdãos citados: Acórdão 1197/2025-Plenário (TCU) 6; Acórdão 526/2025-Plenário (TCU) 6; Acórdão 2315/2026–Plenário (TCU) 2; Acórdão 2054/2013-Plenário (TCU) 1; Acórdão 1832/2022-Plenário (TCU) 1
+Sem os dois acórdãos mais citados, com decisão identificada: em aberto 14/25 | assentadas 27/74

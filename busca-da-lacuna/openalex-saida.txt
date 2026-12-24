@@ -1,0 +1,82 @@
+rules as code | total na base 82 | lidos 82
+legislation as code | total na base 4 | lidos 4
+law as code | total na base 33 | lidos 33
+machine-consumable | total na base 233 | lidos 200
+automated discretion | total na base 5 | lidos 5
+digital discretion | total na base 37 | lidos 37
+system-level bureaucracy | total na base 34 | lidos 34
+regra como código | total na base 0 | lidos 0
+regras como código | total na base 0 | lidos 0
+discricionariedade digital | total na base 0 | lidos 0
+decisão automatizada | total na base 74 | lidos 74
+decisões automatizadas | total na base 342 | lidos 200
+automated decision | total na base 11325 | lidos 200
+distintos 831
+
+## servidores, pessoal ou licença 27
+- 2016 The Reality Code: Interpreting Aggregate LARP Rules as Code that Runs on Humans | rules as code | https://doi.org/10.33063/ijrp.vi7.255
+- 2026 Reproducibility package: explainable rule-based decision support for academic-promotion screening | rules as code | https://doi.org/10.5281/zenodo.23756467
+- 2026 Jurisprudence, Legislation, and Procedural Reform Under Auditable Nonlinear Causal Reconstruction: Proof Standards, Open-Texture Statutes, and Reading-Cost Parity | rules as code | https://doi.org/10.17613/cf3r1-bsz97
+- 2026 Swarmbly LCE: Local Cognitive Extension — reference implementation, validation harness, specification and pre-registered runs (draft) | rules as code | https://doi.org/10.5281/zenodo.23151552
+- 2026 Algorithmic Time Rationing: The New Inverse Care Law | law as code | https://doi.org/10.33774/coe-2026-g91jz
+- 2026 StanceJEV: Typed Probabilistic Stance Detection with Consistency-Verified Decisions | machine-consumable | https://doi.org/10.20944/preprints202610.2724.v1
+- 2026 Distribution Is Not Answerability: Automated Discretion, the Distributive Turn, and the Rule-of-Law Check | automated discretion | https://doi.org/10.5281/zenodo.20847113
+- 2020 Digital Discretion: Unpacking Human and Technological Agency in Automated Decision Making in Sweden’s Social Services | automated decision | https://doi.org/10.1177/0894439320980434
+- 2025 Safety or Naivety: The Choice is Yours: A Handbook of Digital Discretion for Thoughtful Professionals | digital discretion | https://doi.org/10.12709/mon.3v.0
+- 2019 Robot takeover? Analyzing human and technological agency in automated decision-making in social services | digital discretion | null
+- 2026 Artificial Intelligence and Human Resources Management in Cameroon’s Public Sector | digital discretion | https://doi.org/10.52123/1994-2370-2026-1764
+- 2025 Sharenting and Vulnerabilities to Cybercrime Against Children: Field Insights from Assam | digital discretion | https://doi.org/10.66946/guineis.v11.a51
+- 2005 Theory of System-level Bureaucracies and Its Inspiration on China | system-level bureaucracy | null
+- 2025 Artificial Intelligence, Bureaucratic Discretion, and Democratic Administration | system-level bureaucracy | https://doi.org/10.31235/osf.io/gqcnd_v2
+- 2015 Implementation of Public Services in Bogor Regency | system-level bureaucracy | null
+- 2026 Artificial Intelligence in Public Administration | system-level bureaucracy | https://doi.org/10.68740/jjccj22
+- 2026 Encoding governance rules in village e-services: a document-based design evaluation | system-level bureaucracy | https://doi.org/10.29210/30037057000
+- 2020 Processando o Algoritmo: A Mundanização da Tomada de Decisão Automatizada | decisão automatizada | null
+- 2023 As decisões automatizadas no processo de recrutamento e seleção de empregados: entre o poder empregatício e os vieses discriminatórios | decisões automatizadas | https://doi.org/10.29327/5321162.1-8
+- 2026 DESENVOLVIMENTO DE UMA PLATAFORMA IOT PARA MONITORAMENTO INTELIGENTE E IRRIGAÇÃO AUTOMATIZADA: A INTEGRAÇÃO ENTRE BNCC COMPUTAÇÃO E DEMANDAS REAIS | decisão automatizada | https://doi.org/10.68186/professores-computacao-educacao-basica-v2-cap15
+- 2025 Direito Administrativo E Inovações Tecnológicas: O Uso Da Inteligência Artificial No Setor Público | decisões automatizadas | https://doi.org/10.9790/0837-3001020107
+- 2020 Representative Bureaucracy and Attitudes Toward Automated Decision Making | automated decision | https://doi.org/10.1093/jopart/muaa019
+- 2023 Trust in hybrid human‐automated decision‐support | automated decision | https://doi.org/10.1111/ijsa.12423
+- 2023 Automated decision-making in the public sector | automated decision | https://doi.org/10.4337/9781803928562.00072
+- 2022 Citizens’ attitudes towards automated decision-making | automated decision | https://doi.org/10.3233/ip-211516
+- 2019 Value positions viewed through the lens of automated decision-making: The case of social services | automated decision | https://doi.org/10.1016/j.giq.2019.05.004
+- 2021 Suing the algorithm: the mundanization of automated decision-making in public services through litigation | automated decision | https://doi.org/10.1080/1369118x.2021.1924827
+
+## concordância ou semelhança entre codificadores 31
+- 2026 A Socio-Technical Qualitative Framework to Assess Specification Languages Proposed for Rules as Code | machine-consumable | https://doi.org/10.3233/faia261373
+- 2026 Rules-as-code model of EU cross-border FIU dissemination: code, synthetic data and results | rules as code | https://doi.org/10.5281/zenodo.25163033
+- 2026 Reproducibility package: explainable rule-based decision support for academic-promotion screening | rules as code | https://doi.org/10.5281/zenodo.23756467
+- 2025 Read it in Two Steps: Translating Extremely Low-Resource Languages with Code-Augmented Grammar Books | rules as code | https://doi.org/10.18653/v1/2025.acl-long.202
+- 2026 Knowledge Engineering: Acquisition, Validation and Maintenance | rules as code | https://doi.org/10.5281/zenodo.25156336
+- 2023 Encoding legislation: a methodology for enhancing technical validation, legal alignment and interdisciplinarity | rules as code | https://doi.org/10.1007/s10506-023-09350-1
+- 2021 Converting copyright legislation into machine-executable code: interpretation, coding validation and legal alignment | rules as code | https://doi.org/10.1145/3462757.3466083
+- 2026 Jurisprudence, Legislation, and Procedural Reform Under Auditable Nonlinear Causal Reconstruction: Proof Standards, Open-Texture Statutes, and Reading-Cost Parity | rules as code | https://doi.org/10.17613/cf3r1-bsz97
+- 2026 Swarmbly LCE: Local Cognitive Extension — reference implementation, validation harness, specification and pre-registered runs (draft) | rules as code | https://doi.org/10.5281/zenodo.23151552
+- 2026 PoF-X: sealed rule packs and a deterministic verdict kernel. A technical note for researchers | rules as code | https://doi.org/10.5281/zenodo.24623441
+- 2026 Artifact Lifecycle Lab: Replication Package for Measuring Mechanical Reference Integrity in Machine-Consumed Instruction Files | machine-consumable | https://doi.org/10.5281/zenodo.21711431
+- 2007 The Alteration of the Timing System for the Pivot for Tip Coal to Boiler | machine-consumable | null
+- 2014 The second ‘E’ of SHEEP: Equipment | machine-consumable | https://doi.org/10.1093/med/9780199670604.003.0005
+- 2013 Intelligent MADS With Clustering and Elastic Net and Its Application to Optimal Design of Interior PM Synchronous Machines | machine-consumable | https://doi.org/10.1109/tmag.2013.2239627
+- 2026 Measuring Without Fooling Yourself — From tool-call probes to a self-documenting software lifecycle on local models | machine-consumable | https://doi.org/10.5281/zenodo.21724365
+- 2025 Study of Contact Point Wear and its Impact on Process Performance in a Wire Electrical Discharge Machine | machine-consumable | https://doi.org/10.1016/j.procir.2025.01.106
+- 2020 Formulation and Solution Methodology for Reducing Energy Consumption in Two-Machine Bernoulli Serial Lines | machine-consumable | https://doi.org/10.1109/tase.2020.3041440
+- 2026 From Internal Readouts to Governed Legal Reliability: Causal Intervention, Cross-Model Replication, and Harness Ablation under Affiliation Pressure | machine-consumable | https://doi.org/10.5281/zenodo.21895054
+- 2026 StanceJEV: Typed Probabilistic Stance Detection with Consistency-Verified Decisions | machine-consumable | https://doi.org/10.20944/preprints202610.2724.v1
+- 2020 Analysis and Optimization of Energy Consumption in Two-Machine Bernoulli Lines With General Bounds on Machine Efficiency | machine-consumable | https://doi.org/10.1109/tase.2020.2973426
+- 2026 CogniWave: integrating cognitive AI and mmWave radar for human-centered intelligent automation | machine-consumable | https://doi.org/10.1186/s13634-026-01380-6
+- 2022 Digital discretion and public administration in Africa: Implications for the use of artificial intelligence | digital discretion | https://doi.org/10.1177/02666669221117526
+- 2026 Who Authorizes Human–AI Decision Cooperation? | system-level bureaucracy | https://doi.org/10.5281/zenodo.24430696
+- 2026 Governança algorítmica e tomada de decisão automatizada em ambientes Zero-Trust: integração entre detecção de anomalias, explicabilidade e políticas de segurança | decisões automatizadas | https://doi.org/10.70579/csci.v2i1.176
+- 2025 IIoT e Deep Learning: Industrial Internet of Things e Aprendizado Profundo na Indústria 4.0 | decisão automatizada | https://doi.org/10.5281/zenodo.17705154
+- 2026 DECISÕES AUTOMATIZADAS NO JUDICIÁRIO BRASILEIRO E RESPONSABILIDADE CIVIL DO ESTADO | decisões automatizadas | https://doi.org/10.54899/dcs.v23i102.094
+- 2026 A inteligência artificial no processo civil: impactos na produção da prova, decisões automatizadas e garantias fundamentais | decisões automatizadas | https://doi.org/10.51473/rcmos.v1i1.2026.2386
+- 2023 O uso da Inteligência Artificial explicável enquanto ferramenta para compreender decisões automatizadas: possível caminho para aumentar a legitimidade e confiabilidade dos modelos algorítmicos? | decisões automatizadas | https://doi.org/10.5902/1981369469329
+- 2019 Humans and Automated Decision Aids: A Match Made in Heaven? | automated decision | https://doi.org/10.1201/9780429458330-2
+- 2024 AUTOMATED DECISION-MAKING AND ACCESS TO DATA | automated decision | https://doi.org/10.46763/bssr242323087d
+- 2025 DataOps-Oriented Big Data Governance for Automated Decision Pipelines | automated decision | https://doi.org/10.1109/icaft66710.2025.11452860
+
+## os dois critérios 4
+- 2026 Reproducibility package: explainable rule-based decision support for academic-promotion screening | rules as code | https://doi.org/10.5281/zenodo.23756467
+- 2026 Jurisprudence, Legislation, and Procedural Reform Under Auditable Nonlinear Causal Reconstruction: Proof Standards, Open-Texture Statutes, and Reading-Cost Parity | rules as code | https://doi.org/10.17613/cf3r1-bsz97
+- 2026 Swarmbly LCE: Local Cognitive Extension — reference implementation, validation harness, specification and pre-registered runs (draft) | rules as code | https://doi.org/10.5281/zenodo.23151552
+- 2026 StanceJEV: Typed Probabilistic Stance Detection with Consistency-Verified Decisions | machine-consumable | https://doi.org/10.20944/preprints202610.2724.v1

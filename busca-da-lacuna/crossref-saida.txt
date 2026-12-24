@@ -1,0 +1,43 @@
+rules as code 20
+legislation as code 0
+law as code 1
+machine-consumable 2
+automated discretion 2
+digital discretion 10
+system-level bureaucrac 2
+regra como código 0
+regras como código 0
+discricionariedade digital 0
+decisão automatizada 10
+decisões automatizadas 61
+automated decision 214
+distintos 321
+
+## servidores ou licença 9
+- 2016 The Reality Code: Interpreting Aggregate LARP Rules as Code that Runs on Humans | rules as code
+- 2025 Safety or Naivety: The Choice is Yours: A Handbook of Digital Discretion for Thoughtful Professionals | digital discretion
+- 2020 Digital Discretion: Unpacking Human and Technological Agency in Automated Decision Making in Sweden’s Social Services | digital discretion
+- 2023 As decisões automatizadas no processo de recrutamento e seleção de empregados: entre o poder empregatício e os vieses discriminatórios | decisões automatizadas
+- 2026 Explainable AI for Transparent Automated Decision-Making in Enterprise Resource Planning Systems | automated decision
+- 2013 Automated Decision Support to Enhance While-Drilling Decision Making: Where Does it fit Within Drilling Automation? | automated decision
+- 2025 How Context Matters: Human Oversight of Automated Decision-Making Systems in Welfare Administration | automated decision
+- 2025 How Context Matters: Human Oversight of Automated-Decision-Making Systems in Welfare Administration | automated decision
+- 2022 Citizens’ attitudes towards automated decision-making | automated decision
+
+## concordância 11
+- 2022 Digital discretion and public administration in Africa:  Implications for the use of artificial intelligence | digital discretion
+- 2022 Digital discretion and public administration in Africa: Implications for the use of artificial intelligence | digital discretion
+- 2026 Governança algorítmica e tomada de decisão automatizada em ambientes Zero-Trust: integração entre detecção de anomalias, explicabilidade e políticas de segurança | decisão automatizada
+- 2026 DECISÕES AUTOMATIZADAS NO JUDICIÁRIO BRASILEIRO E RESPONSABILIDADE CIVIL DO ESTADO | decisões automatizadas
+- 2026 A inteligência artificial no processo civil: impactos na produção da prova, decisões automatizadas e garantias fundamentais | decisões automatizadas
+- 2023 O uso da Inteligência Artificial explicável enquanto ferramenta para compreender decisões automatizadas: possível caminho para aumentar a legitimidade e confiabilidade dos modelos algorítmicos? | decisões automatizadas
+- 2022 Automated Machine Learning: Ai-Driven Decision Making in Business Analytics | automated decision
+- 2025 Regulating automated decision-making in the Justice system: what is the problem? | automated decision
+- 2026 Sensor-based Intelligent Monitoring Systems: Integrating Embedded Hardware, Real-Time Data Processing, and Automated Decision Support | automated decision
+- 2026 An Automated Decision-Support Framework for Interior Space Quality Evaluation Using Computer Vision and Multi-Criteria Decision-Making | automated decision
+- 2024 Ensuring Data Quality in Automated Decision-Making in Public Administration | automated decision
+
+## complexidade ou indeterminação 3
+- 2026 From natural language to digital logic: conceptualizing ‘rules as code’ within the framework of statutory interpretation | rules as code
+- 2022 Normative Challenges of Risk Regulation of Artificial Intelligence and Automated Decision-Making | automated decision
+- 2022 Normative Challenges of Risk Regulation of Artificial Intelligence and Automated Decision-Making | automated decision

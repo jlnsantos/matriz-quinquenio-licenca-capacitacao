@@ -1,0 +1,596 @@
+[
+ {
+  "n": 1,
+  "codigo": "QN52",
+  "situacao": "Suspensão disciplinar cumprida",
+  "classe": "S"
+ },
+ {
+  "n": 2,
+  "codigo": "QN53",
+  "situacao": "Suspensão convertida em multa",
+  "classe": "C"
+ },
+ {
+  "n": 3,
+  "codigo": "QN48",
+  "situacao": "Falta injustificada integral",
+  "classe": "S"
+ },
+ {
+  "n": 4,
+  "codigo": "QN33",
+  "situacao": "Exercício de cargo em comissão ou equivalente",
+  "classe": "C"
+ },
+ {
+  "n": 5,
+  "codigo": "QN67",
+  "situacao": "Reversão por incapacidade permanente (cessação da causa)",
+  "classe": "S"
+ },
+ {
+  "n": 6,
+  "codigo": "QN49",
+  "situacao": "Atrasos e saídas antecipadas",
+  "classe": "V"
+ },
+ {
+  "n": 7,
+  "codigo": "QN38",
+  "situacao": "Cessão ou requisição para outro órgão",
+  "classe": "C"
+ },
+ {
+  "n": 8,
+  "codigo": "QN51",
+  "situacao": "Faltas abonadas/justificadas por decisão",
+  "classe": "V"
+ },
+ {
+  "n": 9,
+  "codigo": "QN37",
+  "situacao": "Convocação para serviço militar",
+  "classe": "C"
+ },
+ {
+  "n": 10,
+  "codigo": "QN82",
+  "situacao": "Descanso para amamentação",
+  "classe": "C"
+ },
+ {
+  "n": 11,
+  "codigo": "QN98",
+  "situacao": "Intervalo entre vacância/posse e exercício no novo cargo federal",
+  "classe": "S"
+ },
+ {
+  "n": 12,
+  "codigo": "QN42",
+  "situacao": "Remoção, redistribuição, composição de força de trabalho",
+  "classe": "C"
+ },
+ {
+  "n": 13,
+  "codigo": "QN36",
+  "situacao": "Mandato classista/gestão de cooperativa",
+  "classe": "C"
+ },
+ {
+  "n": 14,
+  "codigo": "QN12",
+  "situacao": "Licença à gestante, aborto ou natimorto",
+  "classe": "C"
+ },
+ {
+  "n": 15,
+  "codigo": "QN25",
+  "situacao": "Pós-graduação stricto sensu no País",
+  "classe": "C"
+ },
+ {
+  "n": 16,
+  "codigo": "QN23",
+  "situacao": "Licença para capacitação",
+  "classe": "C"
+ },
+ {
+  "n": 17,
+  "codigo": "QN73",
+  "situacao": "Tempo residual da transição licença-prêmio/LC",
+  "classe": "C"
+ },
+ {
+  "n": 18,
+  "codigo": "QN76",
+  "situacao": "Licença empresarial de pesquisador para inovação",
+  "classe": "V"
+ },
+ {
+  "n": 19,
+  "codigo": "QN87",
+  "situacao": "Redução de jornada com remuneração proporcional",
+  "classe": "C"
+ },
+ {
+  "n": 20,
+  "codigo": "QN28",
+  "situacao": "Treinamento autorizado no exterior",
+  "classe": "C"
+ },
+ {
+  "n": 21,
+  "codigo": "QN13",
+  "situacao": "Prorrogação gestante; internação materna/neonatal",
+  "classe": "C"
+ },
+ {
+  "n": 22,
+  "codigo": "QN39",
+  "situacao": "Exercício provisório por cônjuge",
+  "classe": "C"
+ },
+ {
+  "n": 23,
+  "codigo": "QN93",
+  "situacao": "Trânsito necessário à licença para capacitação no exterior",
+  "classe": "C"
+ },
+ {
+  "n": 24,
+  "codigo": "QN09",
+  "situacao": "Serviço eleitoral e folga eleitoral",
+  "classe": "C"
+ },
+ {
+  "n": 25,
+  "codigo": "QN77",
+  "situacao": "Colaboração científica ou institucional legalmente instituída",
+  "classe": "C"
+ },
+ {
+  "n": 26,
+  "codigo": "QN66",
+  "situacao": "Exoneração/demissão e novo ingresso após ruptura",
+  "classe": "R"
+ },
+ {
+  "n": 27,
+  "codigo": "QN68",
+  "situacao": "Reversão voluntária ou por interesse administrativo",
+  "classe": "V"
+ },
+ {
+  "n": 28,
+  "codigo": "QN46",
+  "situacao": "Licença para atividade política sem remuneração",
+  "classe": "S"
+ },
+ {
+  "n": 29,
+  "codigo": "QN41",
+  "situacao": "SUS à disposição de outro ente",
+  "classe": "V"
+ },
+ {
+  "n": 30,
+  "codigo": "QN85",
+  "situacao": "Recondução ao cargo anteriormente ocupado",
+  "classe": "C"
+ },
+ {
+  "n": 31,
+  "codigo": "QN24",
+  "situacao": "Treinamento regularmente instituído no País",
+  "classe": "C"
+ },
+ {
+  "n": 32,
+  "codigo": "QN15",
+  "situacao": "Licença-paternidade e prorrogação",
+  "classe": "C"
+ },
+ {
+  "n": 33,
+  "codigo": "QN31",
+  "situacao": "Afastamento do cargo de origem para curso de formação federal",
+  "classe": "S"
+ },
+ {
+  "n": 34,
+  "codigo": "QN75",
+  "situacao": "Período de curso de formação reconhecido após aprovação e investidura",
+  "classe": "C"
+ },
+ {
+  "n": 35,
+  "codigo": "QN07",
+  "situacao": "Falecimento de familiar",
+  "classe": "C"
+ },
+ {
+  "n": 36,
+  "codigo": "QN55",
+  "situacao": "Comissão de inquérito/PAD e sindicância",
+  "classe": "V"
+ },
+ {
+  "n": 37,
+  "codigo": "QN02",
+  "situacao": "Horário especial (estudante, PCD, dependente)",
+  "classe": "C"
+ },
+ {
+  "n": 38,
+  "codigo": "QN83",
+  "situacao": "Ausência COVID-19 distinta do trabalho remoto",
+  "classe": "V"
+ },
+ {
+  "n": 39,
+  "codigo": "QN54",
+  "situacao": "Afastamento preventivo em PAD",
+  "classe": "V"
+ },
+ {
+  "n": 40,
+  "codigo": "QN62",
+  "situacao": "GECC, negociação sindical, dispensa de ponto",
+  "classe": "V"
+ },
+ {
+  "n": 41,
+  "codigo": "QN40",
+  "situacao": "Deslocamento para nova sede (trânsito)",
+  "classe": "C"
+ },
+ {
+  "n": 42,
+  "codigo": "QN78",
+  "situacao": "Afastamento em acumulação de cargos (investidura em comissão)",
+  "classe": "V"
+ },
+ {
+  "n": 43,
+  "codigo": "QN10",
+  "situacao": "Competição/representação desportiva nacional",
+  "classe": "C"
+ },
+ {
+  "n": 44,
+  "codigo": "QN50",
+  "situacao": "Falta por greve",
+  "classe": "V"
+ },
+ {
+  "n": 45,
+  "codigo": "QN71",
+  "situacao": "Tempo público federal civil anterior",
+  "classe": "V"
+ },
+ {
+  "n": 46,
+  "codigo": "QN90",
+  "situacao": "Tempo celetista federal anterior ao RJU com transposição legal",
+  "classe": "C"
+ },
+ {
+  "n": 47,
+  "codigo": "QN60",
+  "situacao": "Participação em liquidação de outro órgão",
+  "classe": "V"
+ },
+ {
+  "n": 48,
+  "codigo": "QN92",
+  "situacao": "Anulação de desligamento sem restabelecimento integral expressamente reconhecido",
+  "classe": "V"
+ },
+ {
+  "n": 49,
+  "codigo": "QN94",
+  "situacao": "Licença-maternidade do pai monoparental",
+  "classe": "C"
+ },
+ {
+  "n": 50,
+  "codigo": "QN81",
+  "situacao": "Disponibilidade e posterior aproveitamento",
+  "classe": "S"
+ },
+ {
+  "n": 51,
+  "codigo": "QN95",
+  "situacao": "Licença parental da mãe não gestante em união homoafetiva",
+  "classe": "C"
+ },
+ {
+  "n": 52,
+  "codigo": "QN47",
+  "situacao": "Licença incentivada sem remuneração",
+  "classe": "S"
+ },
+ {
+  "n": 53,
+  "codigo": "QN04",
+  "situacao": "Doação de sangue",
+  "classe": "C"
+ },
+ {
+  "n": 54,
+  "codigo": "QN44",
+  "situacao": "Licença por afastamento de cônjuge sem exercício",
+  "classe": "S"
+ },
+ {
+  "n": 55,
+  "codigo": "QN72",
+  "situacao": "Tempo estadual/municipal/DF, privado, mandato anterior, tiro de guerra",
+  "classe": "E"
+ },
+ {
+  "n": 56,
+  "codigo": "QN45",
+  "situacao": "Licença para atividade política remunerada",
+  "classe": "S"
+ },
+ {
+  "n": 57,
+  "codigo": "QN16",
+  "situacao": "Saúde própria (inclusive curta duração)",
+  "classe": "L"
+ },
+ {
+  "n": 58,
+  "codigo": "QN19",
+  "situacao": "Doença em pessoa da família remunerada",
+  "classe": "L"
+ },
+ {
+  "n": 59,
+  "codigo": "QN34",
+  "situacao": "Cargo/função de governo por nomeação presidencial",
+  "classe": "C"
+ },
+ {
+  "n": 60,
+  "codigo": "QN03",
+  "situacao": "Férias",
+  "classe": "C"
+ },
+ {
+  "n": 61,
+  "codigo": "QN97",
+  "situacao": "Complementação de licença parental por falecimento do beneficiário",
+  "classe": "C"
+ },
+ {
+  "n": 62,
+  "codigo": "QN43",
+  "situacao": "Licença para tratar de interesses particulares (LIP)",
+  "classe": "S"
+ },
+ {
+  "n": 63,
+  "codigo": "QN56",
+  "situacao": "Abandono/inassiduidade habitual",
+  "classe": "V"
+ },
+ {
+  "n": 64,
+  "codigo": "QN86",
+  "situacao": "Readaptação funcional em atribuições compatíveis",
+  "classe": "C"
+ },
+ {
+  "n": 65,
+  "codigo": "QN01",
+  "situacao": "Exercício presencial, teletrabalho e PGD",
+  "classe": "C"
+ },
+ {
+  "n": 66,
+  "codigo": "QN32",
+  "situacao": "Serviço em organismo internacional",
+  "classe": "C"
+ },
+ {
+  "n": 67,
+  "codigo": "QN20",
+  "situacao": "Doença familiar sem remuneração",
+  "classe": "S"
+ },
+ {
+  "n": 68,
+  "codigo": "QN59",
+  "situacao": "Aguardando exoneração",
+  "classe": "V"
+ },
+ {
+  "n": 69,
+  "codigo": "QN89",
+  "situacao": "Cautelar judicial de afastamento da função, sem prisão",
+  "classe": "C"
+ },
+ {
+  "n": 70,
+  "codigo": "QN17",
+  "situacao": "Doença especificada em lei (saúde própria)",
+  "classe": "L"
+ },
+ {
+  "n": 71,
+  "codigo": "QN84",
+  "situacao": "PGD: inexecução do plano de trabalho não compensada",
+  "classe": "V"
+ },
+ {
+  "n": 72,
+  "codigo": "QN35",
+  "situacao": "Mandato eletivo durante vínculo federal",
+  "classe": "C"
+ },
+ {
+  "n": 73,
+  "codigo": "QN65",
+  "situacao": "Mudança de cargo federal sem quebra do vínculo",
+  "classe": "C"
+ },
+ {
+  "n": 74,
+  "codigo": "QN80",
+  "situacao": "Anistia e readmissão com efeitos retroativos",
+  "classe": "V"
+ },
+ {
+  "n": 75,
+  "codigo": "QN57",
+  "situacao": "Suspensão temporária administrativa ou recadastramento",
+  "classe": "V"
+ },
+ {
+  "n": 76,
+  "codigo": "QN99",
+  "situacao": "Afastamento judicial cautelar por improbidade administrativa",
+  "classe": "V"
+ },
+ {
+  "n": 77,
+  "codigo": "QN79",
+  "situacao": "Situação excepcional: pandemia e suspensão de pedidos de LC",
+  "classe": "C"
+ },
+ {
+  "n": 78,
+  "codigo": "QN18",
+  "situacao": "Acidente em serviço/doença profissional",
+  "classe": "C"
+ },
+ {
+  "n": 79,
+  "codigo": "QN64",
+  "situacao": "Primeiro ingresso em cargo efetivo",
+  "classe": "N"
+ },
+ {
+  "n": 80,
+  "codigo": "QN27",
+  "situacao": "Missão no exterior",
+  "classe": "C"
+ },
+ {
+  "n": 81,
+  "codigo": "QN69",
+  "situacao": "Reintegração com restabelecimento integral do vínculo",
+  "classe": "C"
+ },
+ {
+  "n": 82,
+  "codigo": "QN06",
+  "situacao": "Casamento ou união estável",
+  "classe": "C"
+ },
+ {
+  "n": 83,
+  "codigo": "QN88",
+  "situacao": "Pesquisa, desenvolvimento e inovação com continuidade das atividades de origem",
+  "classe": "C"
+ },
+ {
+  "n": 84,
+  "codigo": "QN30",
+  "situacao": "Ação de desenvolvimento em serviço (dias/horas)",
+  "classe": "C"
+ },
+ {
+  "n": 85,
+  "codigo": "QN21",
+  "situacao": "Saúde aguardando perícia",
+  "classe": "V"
+ },
+ {
+  "n": 86,
+  "codigo": "QN22",
+  "situacao": "Consulta/exame e acompanhamento autorizado",
+  "classe": "V"
+ },
+ {
+  "n": 87,
+  "codigo": "QN14",
+  "situacao": "Licença à adotante, inclusive prorrogação",
+  "classe": "C"
+ },
+ {
+  "n": 88,
+  "codigo": "QN05",
+  "situacao": "Alistamento/recadastramento eleitoral",
+  "classe": "C"
+ },
+ {
+  "n": 89,
+  "codigo": "QN08",
+  "situacao": "Júri e serviço obrigatório por lei",
+  "classe": "C"
+ },
+ {
+  "n": 90,
+  "codigo": "QN96",
+  "situacao": "Prorrogação da licença-paternidade por internação",
+  "classe": "C"
+ },
+ {
+  "n": 91,
+  "codigo": "QN58",
+  "situacao": "Reclusão",
+  "classe": "V"
+ },
+ {
+  "n": 92,
+  "codigo": "QN29",
+  "situacao": "Viagem a serviço no País ou exterior",
+  "classe": "C"
+ },
+ {
+  "n": 93,
+  "codigo": "QN70",
+  "situacao": "Aposentadoria sem reversão ou óbito",
+  "classe": "E"
+ },
+ {
+  "n": 94,
+  "codigo": "QN61",
+  "situacao": "Banco de horas, recesso, compensação",
+  "classe": "V"
+ },
+ {
+  "n": 95,
+  "codigo": "QN74",
+  "situacao": "Tempo militar anterior nas Forças Armadas",
+  "classe": "C"
+ },
+ {
+  "n": 96,
+  "codigo": "QN91",
+  "situacao": "Emprego celetista em empresa pública/sociedade de economia mista sem transposição aplicável",
+  "classe": "E"
+ },
+ {
+  "n": 97,
+  "codigo": "QN63",
+  "situacao": "Ponto não registrado, manutenção, erro de cadastro",
+  "classe": "V"
+ },
+ {
+  "n": 98,
+  "codigo": "QN11",
+  "situacao": "Ponto facultativo, folga regular e serviço externo",
+  "classe": "C"
+ },
+ {
+  "n": 99,
+  "codigo": "QN26",
+  "situacao": "Estudo autorizado no exterior",
+  "classe": "C"
+ }
+]

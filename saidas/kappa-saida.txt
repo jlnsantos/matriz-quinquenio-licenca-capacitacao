@@ -1,0 +1,42 @@
+Situações classificadas: 99 de 99 (em sequência desde a 1ª)
+Sete classes: concordância observada 84,8% | kappa 0,76 | IC95% 0,63 a 0,86
+V contra assentadas: concordância observada 84,8% | kappa 0,60 | IC95% 0,40 a 0,77 | kappa máximo dadas as marginais 0,97 | PABAK 0,70
+Situações V na matriz 25 | na classificação cega 26 | V nas duas 18
+
+Matriz (linhas) contra classificação cega (colunas)
+        C   L   S   V   R   N   E
+  C    47   0   0   7   0   0   0   n=54
+  L     0   3   0   0   0   0   0   n=3
+  S     0   0  11   1   0   0   0   n=12
+  V     6   0   1  18   0   0   0   n=25
+  R     0   0   0   0   1   0   0   n=1
+  N     0   0   0   0   0   1   0   n=1
+  E     0   0   0   0   0   0   3   n=3
+
+Concordância por grau de segurança: Alta 69/73 | Média 15/26
+Concordância específica (Fleiss), positiva para V 0,71 | negativa 0,90 | discordâncias matriz V e cega assentada 7 | matriz assentada e cega V 8
+Kappa V contra assentadas, segurança Alta: 0,72 | IC95% 0,38 a 0,94 | n 73 | V na matriz 9 | V na cega 7 | V nas duas 6
+Kappa V contra assentadas, segurança Média: 0,05 | IC95% -0,31 a 0,42 | n 26 | V na matriz 16 | V na cega 19 | V nas duas 12
+Concordância específica, IC95%: positiva 0,54 a 0,83 | negativa 0,84 a 0,95
+Anotações entre parênteses, em aberto na matriz: 10 de 25 | com juízo de vigência 1 | marcadas V pela cega: com anotação 8/10, sem anotação 10/15
+Juízo de vigência, em aberto na matriz: marcadas V pela cega com juízo 1/1, sem juízo 17/24
+Anotações entre parênteses, assentadas na matriz: 14 de 74 | com juízo de vigência 7 | marcadas V pela cega: com anotação 3/14, sem anotação 5/60
+Juízo de vigência, assentadas na matriz: marcadas V pela cega com juízo 2/7, sem juízo 6/67
+Concordância esperada ao acaso: sete classes 0,38 | V contra assentadas 0,62
+
+Discordâncias
+  QN98 | Intervalo entre vacância/posse e exercício no novo cargo federal | matriz S, cega V | Média | Examinar datas de vacância, posse, exercício e continuidade jurídica do vínculo; prazo legal não implica por si só cômputo.
+  QN76 | Licença empresarial de pesquisador para inovação | matriz V, cega S | Média | Licença sem remuneração do art. 15 da Lei 10.973/2004 não equivale a exercício; preserva-se vínculo.
+  QN93 | Trânsito necessário à licença para capacitação no exterior | matriz C, cega V | Média | Verificar se os dias de trânsito integram o ato de afastamento autorizado; não há extensão automática.
+  QN41 | SUS à disposição de outro ente | matriz V, cega C | Média | Pressupõe cessão/disposição regular ao SUS com manutenção do vínculo federal e exercício.
+  QN85 | Recondução ao cargo anteriormente ocupado | matriz C, cega V | Média | Apurar continuidade e datas dos vínculos, bem como efeitos do ato de recondução e dos intervalos.
+  QN55 | Comissão de inquérito/PAD e sindicância | matriz V, cega C | Alta | Atuação em comissão regularmente constituída configura serviço público.
+  QN78 | Afastamento em acumulação de cargos (investidura em comissão) | matriz V, cega C | Média | Investidura regular em comissão com afastamento legal; vedada contagem duplicada de tempo concomitante.
+  QN60 | Participação em liquidação de outro órgão | matriz V, cega C | Média | Se investido formalmente em atividade de liquidação, trata-se de exercício funcional.
+  QN97 | Complementação de licença parental por falecimento do beneficiário | matriz C, cega V | Média | Examinar modalidade de licença reconhecida e incidência temporal e subjetiva da norma pertinente ao RJU.
+  QN89 | Cautelar judicial de afastamento da função, sem prisão | matriz C, cega V | Média | Verificar decisão judicial, duração, efeitos sobre o vínculo e eventual reconhecimento posterior do período.
+  QN06 | Casamento ou união estável | matriz C, cega V | Alta | Casamento está no art. 97, III, a; para união estável, NT 16379/2017 não reconhece automaticamente licença-gala.
+  QN22 | Consulta/exame e acompanhamento autorizado | matriz V, cega C | Alta | Ausência autorizada para consulta/exame, nos termos e condições da norma de frequência.
+  QN96 | Prorrogação da licença-paternidade por internação | matriz C, cega V | Média | Verificar base específica para extensão por internação no RJU e a licença efetivamente concedida; não presumir regra celetista.
+  QN61 | Banco de horas, recesso, compensação | matriz V, cega C | Alta | Compensação, recesso e banco de horas regularmente usufruídos não constituem falta injustificada.
+  QN74 | Tempo militar anterior nas Forças Armadas | matriz C, cega V | Média | Art. 100 contempla serviço federal militar, mas verificar natureza do tempo, continuidade e alcance da averbação para LC; tiro de guerra é distinto.

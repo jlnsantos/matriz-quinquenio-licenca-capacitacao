@@ -1,0 +1,22 @@
+rules as code 0 (lidos 159)
+legislation as code 0 (lidos 170)
+law as code 0 (lidos 558)
+machine-consumable 0 (lidos 353)
+automated discretion 0 (lidos 141)
+digital discretion 0 (lidos 1000)
+system-level bureaucrac 0 (lidos 1000)
+regra como código 0 (lidos 1000)
+regras como código 0 (lidos 1000)
+discricionariedade digital 0 (lidos 1000)
+decisão automatizada 0 (lidos 598)
+decisões automatizadas 0 (lidos 241)
+automated decision 0 (lidos 650)
+distintos 0
+
+## todos
+
+## servidores ou licença 0
+
+## concordância 0
+
+## complexidade ou indeterminação 0
