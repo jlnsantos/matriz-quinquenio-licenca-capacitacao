@@ -6,15 +6,16 @@ Normas distintas: grafias na matriz 345 | após unificar as grafias variantes de
 Jurisprudência distinta: 55 | apoio distinto: 188
 
 Blocos
-C+L: n=57; normas mediana 5 (Q1 4, Q3 9); base legal principal mediana 3; infralegal mediana 50%; ano mediano por situação 2015 (57 com ano); com jurisprudência 18; código na parte lida 33, catálogo 6, só frequência 3, sem código 15, algum código 42/57 (74%)
+C+L: n=57; normas mediana 5 (Q1 4, Q3 9); base legal principal mediana 3; infralegal mediana 50%; ano mediano por situação 2015 (57 com ano); com jurisprudência 18; código na parte lida 32, catálogo 7, só frequência 3, sem código 15, algum código 42/57 (74%)
 S+R+N+E: n=17; normas mediana 9 (Q1 7, Q3 12); base legal principal mediana 4; infralegal mediana 69%; ano mediano por situação 2010.5 (17 com ano); com jurisprudência 9; código na parte lida 10, catálogo 0, só frequência 3, sem código 4, algum código 13/17 (76%)
-V: n=25; normas mediana 14 (Q1 10, Q3 23); base legal principal mediana 4; infralegal mediana 70%; ano mediano por situação 2023 (25 com ano); com jurisprudência 19; código na parte lida 12, catálogo 5, só frequência 6, sem código 2, algum código 23/25 (92%)
+V: n=25; normas mediana 14 (Q1 10, Q3 23); base legal principal mediana 4; infralegal mediana 70%; ano mediano por situação 2023 (25 com ano); com jurisprudência 19; código na parte lida 11, catálogo 6, só frequência 6, sem código 2, algum código 23/25 (92%)
 
 Probabilidade de superioridade (empates valem 0,5)
 V contra assentadas, normas: 0,83 IC95% 0,73 a 0,91
 V contra C e L, normas: 0,85 IC95% 0,75 a 0,93
 V contra assentadas, só a base legal principal: 0,65 IC95% 0,53 a 0,77
-V contra assentadas, só situações sem decisão judicial: 0,83 IC95% 0,57 a 0,98 | n 6 e 47, medianas 11 e 5
+V contra assentadas, só a base legal principal, sem a Lei nº 15.371/2026 (vigência futura): 0,66 IC95% 0,53 a 0,77 | situações que a citam QN15 C, QN94 C, QN97 C
+V contra assentadas, só situações sem decisão judicial nem do TCU: 0,83 IC95% 0,57 a 0,98 | n 6 e 47, medianas 11 e 5
 Mediana geral de normas por situação: 8
 V contra assentadas, ano mediano por situação (mais recente): 0,73 IC95% 0,61 a 0,84 | n 25 e 74
 Dentro do grupo: 1: V 6 med 23.5, assentadas 5 med 5, PS 0,95 | 3: V 1 med 11, assentadas 5 med 5, PS 1,00 | 6: V 2 med 10.5, assentadas 9 med 5, PS 0,72 | 8: V 1 med 7, assentadas 4 med 4, PS 0,75 | 9: V 2 med 22, assentadas 1 med 12, PS 1,00 | 10: V 6 med 9, assentadas 3 med 7, PS 0,81 | 11: V 6 med 12.5, assentadas 14 med 11, PS 0,61 | 12: V 1 med 14, assentadas 1 med 6, PS 1,00
@@ -71,8 +72,8 @@ Nota da planilha de códigos: Fonte dos códigos: telas da Tabela de Afastamento
 Classificação cega
 Densidade pela classificação cega: V n=26 mediana 11.5 | assentadas n=73 mediana 7 | PS 0,73 IC95% 0,61 a 0,84
 Três zonas
-núcleo em aberto: n=18; normas mediana 14.5 (Q1 10, Q3 22.25); base legal principal mediana 4; infralegal mediana 68%; ano mediano por situação 2021.5 (18 com ano); com jurisprudência 15; código na parte lida 9, catálogo 1, só frequência 6, sem código 2, algum código 16/18 (89%)
-disputada: n=15; normas mediana 10 (Q1 6, Q3 11.5); base legal principal mediana 3; infralegal mediana 75%; ano mediano por situação 2016 (15 com ano); com jurisprudência 7; código na parte lida 5, catálogo 4, só frequência 0, sem código 6, algum código 9/15 (60%)
+núcleo em aberto: n=18; normas mediana 14.5 (Q1 10, Q3 22.25); base legal principal mediana 4; infralegal mediana 68%; ano mediano por situação 2021.5 (18 com ano); com jurisprudência 15; código na parte lida 8, catálogo 2, só frequência 6, sem código 2, algum código 16/18 (89%)
+disputada: n=15; normas mediana 10 (Q1 6, Q3 11.5); base legal principal mediana 3; infralegal mediana 75%; ano mediano por situação 2016 (15 com ano); com jurisprudência 7; código na parte lida 4, catálogo 5, só frequência 0, sem código 6, algum código 9/15 (60%)
 assentada nas duas: n=66; normas mediana 6 (Q1 4, Q3 9); base legal principal mediana 3; infralegal mediana 56%; ano mediano por situação 2014.25 (66 com ano); com jurisprudência 24; código na parte lida 41, catálogo 6, só frequência 6, sem código 13, algum código 53/66 (80%)
 PS núcleo contra assentadas nas duas: 0,84 IC95% 0,73 a 0,93
 PS disputadas contra assentadas nas duas: 0,69 IC95% 0,54 a 0,83
@@ -100,9 +101,9 @@ Recência por ano máximo: V mediana 2026, assentadas 2025, PS 0,72 IC95% 0,63 a
 Normas até 2018: PS 0,60 IC95% 0,47 a 0,73 | de 2019 em diante: PS 0,79 IC95% 0,67 a 0,89
 Só leis e decretos: V mediana 3, assentadas 2, PS 0,63 IC95% 0,50 a 0,75
 Sem notas técnicas e informativas: PS 0,86 IC95% 0,77 a 0,94
-Bloco C+L: código de afastamento lido 33/57 (58%), lido ou inferido pelo catálogo 39/57 (68%)
+Bloco C+L: código de afastamento lido 32/57 (56%), lido ou inferido pelo catálogo 39/57 (68%)
 Bloco S+R+N+E: código de afastamento lido 10/17 (59%), lido ou inferido pelo catálogo 10/17 (59%)
-Bloco V: código de afastamento lido 12/25 (48%), lido ou inferido pelo catálogo 17/25 (68%)
+Bloco V: código de afastamento lido 11/25 (44%), lido ou inferido pelo catálogo 17/25 (68%)
 Situações que citam a NT 61/2015: QN31 (S), QN65 (C), QN66 (R), QN71 (V), QN74 (C), QN85 (C), QN90 (C)
 Triagem de vigência: registros 203 | normas distintas citadas pelas V 200
 Sensibilidade, tempo militar (QN74) e recondução (QN85) como V: 0,84 IC95% 0,75 a 0,91

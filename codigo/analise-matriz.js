@@ -74,8 +74,11 @@ console.log('\nProbabilidade de superioridade (empates valem 0,5)');
 console.log('V contra assentadas, normas:', dec2(PS(Vs.map(nN), As.map(nN))), 'IC95%', fmt(icPS(Vs.map(nN), As.map(nN))));
 console.log('V contra C e L, normas:', dec2(PS(Vs.map(nN), CL.map(nN))), 'IC95%', fmt(icPS(Vs.map(nN), CL.map(nN))));
 console.log('V contra assentadas, só a base legal principal:', dec2(PS(Vs.map(nP), As.map(nP))), 'IC95%', fmt(icPS(Vs.map(nP), As.map(nP))));
+// A Lei nº 15.371/2026, na base legal principal de três situações assentadas, trata do empregado celetista e só vigora em 01/01/2027, como a própria matriz anota.
+const nPv = s => (s.H || '').split('\n').map(z => z.trim()).filter(Boolean).filter(z => !/15\.371\/2026/.test(z)).length;
+console.log('V contra assentadas, só a base legal principal, sem a Lei nº 15.371/2026 (vigência futura):', dec2(PS(Vs.map(nPv), As.map(nPv))), 'IC95%', fmt(icPS(Vs.map(nPv), As.map(nPv))), `| situações que a citam ${S.filter(s => nPv(s) !== nP(s)).map(s => s.A + ' ' + s.C).join(', ')}`);
 const sj = ss => ss.filter(s => !temJur.has(s.A)).map(nN);
-console.log('V contra assentadas, só situações sem decisão judicial:', dec2(PS(sj(Vs), sj(As))), 'IC95%', fmt(icPS(sj(Vs), sj(As))), `| n ${sj(Vs).length} e ${sj(As).length}, medianas ${med(sj(Vs))} e ${med(sj(As))}`);
+console.log('V contra assentadas, só situações sem decisão judicial nem do TCU:', dec2(PS(sj(Vs), sj(As))), 'IC95%', fmt(icPS(sj(Vs), sj(As))), `| n ${sj(Vs).length} e ${sj(As).length}, medianas ${med(sj(Vs))} e ${med(sj(As))}`);
 console.log('Mediana geral de normas por situação:', med(S.map(nN)));
 const aV = Vs.map(anoSit).filter(a => !isNaN(a)), aA = As.map(anoSit).filter(a => !isNaN(a));
 console.log('V contra assentadas, ano mediano por situação (mais recente):', dec2(PS(aV, aA)), 'IC95%', fmt(icPS(aV, aA)), `| n ${aV.length} e ${aA.length}`);
